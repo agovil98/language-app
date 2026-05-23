@@ -1,0 +1,18 @@
+{
+  "name": "Bhasha-Setu (भाषा-सेतु)",
+  "short_name": "Bhasha-Setu",
+  "description": "An interactive, comparative trilingual learning bridge for Marathi, Hindi, and English.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#3836eb",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
